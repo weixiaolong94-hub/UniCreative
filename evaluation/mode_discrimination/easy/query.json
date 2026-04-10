@@ -1,0 +1,250 @@
+{"query": "请写一部关于“AI觉醒”的科幻小说第一章，重点描写主角发现异常代码的过程，不少于2000字。", "label": "Long", "reason": "长篇小说创作涉及复杂的情节铺垫、环境描写和人物塑造，必须预先规划叙事节奏。"}
+{"query": "为一款主打“0糖0卡”的气泡水写一句简短有力的广告Slogan。", "label": "Short", "reason": "广告标语侧重灵感迸发与极致凝练，受字数限制，无需逻辑规划。"}
+{"query": "撰写一份关于《全球气候变暖对极地生态影响》的深度调研报告，包含现状、原因和未来预测。", "label": "Long", "reason": "深度调研报告涉及多方面的数据分析与因果论证，需要严密的结构化大纲支撑。"}
+{"query": "写一个请假条发给老板，理由是发烧了，去医院打点滴。", "label": "Short", "reason": "日常事务性沟通，意图单一且篇幅极短，直接陈述事实即可。"}
+{"query": "请写一个关于“失落的亚特兰蒂斯”的奇幻电影剧本大纲，包含序幕、发展、高潮和结局。", "label": "Long", "reason": "剧本大纲需要对各阶段冲突进行精密的衔接与构思，必须进行全局结构设计。"}
+{"query": "用“月光、故乡、酒”三个词写一首五言绝句。", "label": "Short", "reason": "古诗创作依赖瞬间的词藻感悟与格律直觉，规划大纲会破坏其文学意蕴。"}
+{"query": "为乔布斯写一篇详细的人物小传，涵盖他的童年、被苹果开除以及回归后的辉煌。", "label": "Long", "reason": "人物传记时间跨度大，涉及多个关键转折点，需按时间线进行系统性编排。"}
+{"query": "帮我写一条发朋友圈的文案，配图是刚做好的红烧肉，语气要调皮一点。", "label": "Short", "reason": "社交媒体即兴表达，侧重情感互动与口语化表达，无需篇章规划。"}
+{"query": "写一篇不少于1500字的议论文，探讨“短视频是否降低了年轻人的专注力”，论据要充分。", "label": "Long", "reason": "议论文需建立完整的论点、论据与论证闭环，属于典型的强逻辑长文任务。"}
+{"query": "简短总结一下《哈利·波特与魔法石》的核心剧情，不超过100字。", "label": "Short", "reason": "极致概括任务，重点在于信息的过滤与压缩，而非逻辑的重新构建。"}
+{"query": "请构思一个大型武侠RPG游戏的完整世界观，包括四大门派的历史恩怨和武功体系设定。", "label": "Long", "reason": "游戏设定涉及宏大的历史背景与平衡的规则系统，需要高密度的结构化构筑。"}
+{"query": "给我讲一个冷笑话，要很短的那种。", "label": "Short", "reason": "单纯的娱乐输出，依赖即兴灵感，不具备叙事结构需求。"}
+{"query": "写一篇关于“如何从零开始学习Python”的详细教程，分为入门、进阶和实战三个阶段。", "label": "Long", "reason": "教程指南需要遵循循序渐进的教学逻辑，必须分阶段进行模块化规划。"}
+{"query": "祝我的客户李总中秋节快乐，写一段正式得得体的祝福短信。", "label": "Short", "reason": "标准的节日礼仪问候，格式固定，侧重辞藻修饰而非逻辑构思。"}
+{"query": "创作一个发生在中世纪欧洲的悬疑探案故事，主角是一名炼金术士，篇幅要长，情节要曲折。", "label": "Long", "reason": "悬疑故事依赖严密的线索布局与多重反转，必须预先设计逻辑闭环。"}
+{"query": "为“保护海洋环境”写一条公益标语，要求朗朗上口。", "label": "Short", "reason": "公益标语重在听觉记忆与节奏感，属于短文本创意任务。"}
+{"query": "请分析《红楼梦》中林黛玉和薛宝钗的性格差异，写一篇深度文学评论文章。", "label": "Long", "reason": "深度评论需从文本细节、文化意涵等多个维度进行对比论证，需构建严谨框架。"}
+{"query": "回复这封邮件：确认下周三下午两点参加会议。", "label": "Short", "reason": "简单的事务确认回复，直接产出结果即可，无篇章规划空间。"}
+{"query": "写一份关于“推广新能源汽车”的市场营销策划全案，包含SWOT分析和具体的执行路径。", "label": "Long", "reason": "商业策划案涉及复杂的市场环境分析与执行细节，具备极强的结构化属性。"}
+{"query": "用一句话形容你现在想下班的心情。", "label": "Short", "reason": "单一维度的情感表达，强调瞬间的创意张力。"}
+{"query": "请写一篇关于“二战诺曼底登陆”的历史回顾长文，详细描述战役背景和关键转折点。", "label": "Long", "reason": "历史长文需梳理庞杂的时间节点与因果关系，必须按阶段进行叙事规划。"}
+{"query": "给女朋友写一段睡前情话，要甜一点，简短一点。", "label": "Short", "reason": "侧重情感共鸣与氛围营造，短文本直出效果更好。"}
+{"query": "创作一个时长为30分钟的校园广播剧剧本，讲述关于暗恋的故事。", "label": "Long", "reason": "剧本涉及角色对话、场景切换及情感起伏的精准控制，必须规划结构。"}
+{"query": "为一家新开的火锅店写三条开业促销的朋友圈文案。", "label": "Short", "reason": "营销文案侧重卖点罗列与情绪调动，不涉及深层逻辑规划。"}
+{"query": "写一篇关于“量子力学入门”的科普长文，通俗易懂地解释薛定谔的猫和量子纠缠。", "label": "Long", "reason": "科普长文需将深奥理论拆解为易懂的类比与案例，属于复杂的知识架构任务。"}
+{"query": "翻译这句话成英文：“欲穷千里目，更上一层楼。”", "label": "Short", "reason": "单句翻译任务，重点在于词义对应与文化转译，无篇章结构可规划。"}
+{"query": "请规划一份“西安深度5日游”的详细旅行攻略，精确到每天的景点路线和美食推荐。", "label": "Long", "reason": "攻略涉及地理、时间及资源的多重统筹，属于典型的系统性计划任务。"}
+{"query": "写一副春节对联，上联要包含“龙”，下联要包含“春”。", "label": "Short", "reason": "对联受严苛的对仗与字数限制，侧重辞藻的选择而非逻辑的演进。"}
+{"query": "编写一个恐怖小说的开头，设定在一个废弃的精神病院，要营造出极度压抑的氛围，字数多一点。", "label": "Long", "reason": "氛围描写需通过多层次的感官刻画与心理暗示逐步堆叠，需要叙事构思。"}
+{"query": "解释一下什么是“元宇宙”，用一段话概括，不要太长。", "label": "Short", "reason": "名词解释任务，旨在提供精炼的定义，不涉及复杂的论证结构。"}
+{"query": "为一款开放世界游戏设计主线剧情任务链，包含10个连续的任务节点和剧情反转。", "label": "Long", "reason": "任务链涉及剧情的逻辑衔接与因果推进，属于长时段的逻辑规划。"}
+{"query": "给外卖小哥发条消息，告诉他放在门口的柜子上就行。", "label": "Short", "reason": "日常指令性沟通，信息点极度单一。"}
+{"query": "写一篇关于“区块链技术在金融领域应用”的行业白皮书章节，重点分析去中心化金融(DeFi)。", "label": "Long", "reason": "行业报告需涵盖现状、机制与影响评价，需建立严谨的学术论述结构。"}
+{"query": "用“虽然...但是...”造一个搞笑的句子。", "label": "Short", "reason": "语言练习任务，侧重即兴逻辑转折。"}
+{"query": "创作一部以“时间旅行”为主题的连载小说大纲，设定好时间悖论的规则和结局。", "label": "Long", "reason": "连载小说需预设复杂的世界观规则与结局闭环，必须全局统筹。"}
+{"query": "恭喜同事晋升部门经理，写一句简单的贺词。", "label": "Short", "reason": "标准的社交辞令，直接产出结果。"}
+{"query": "写一篇不少于3000字的演讲稿，主题是“科技创新引领未来”，需要有引人入胜的开场。", "label": "Long", "reason": "超长篇演讲稿需通过多个层级展开论述并维持听众注意力，需精细规划结构。"}
+{"query": "写一个关于“程序员”的段子。", "label": "Short", "reason": "段子依赖瞬间的幽默逻辑，不具备篇幅构思需求。"}
+{"query": "详细记录一种虚构的魔法生物“火焰独角兽”的生态习性、繁殖方式和分布区域，写成图鉴风格。", "label": "Long", "reason": "虚构生物设定涉及多个维度的逻辑自洽，属于系统性的设定规划任务。"}
+{"query": "评价一下刚才吃的肯德基新品汉堡，写一段100字以内的小红书评价。", "label": "Short", "reason": "个人体验的瞬间反馈，重点在情绪化表达而非结构。"}
+{"query": "请撰写一份公司年度总结报告，包含财务数据分析、业务亮点回顾和明年规划。", "label": "Long", "reason": "年度总结涉及过去与未来的系统性梳理，是强结构化的公文写作。"}
+{"query": "帮我想一个好听的英文名，适合女生，寓意是“阳光”。", "label": "Short", "reason": "典型的短文本匹配任务。"}
+{"query": "写一个发生在未来火星基地的密室杀人案故事，逻辑要严密，篇幅要长。", "label": "Long", "reason": "密室探案依赖严密的时间线与诡计设计，属于高难度逻辑构思任务。"}
+{"query": "列出去海边旅游必带的5样东西。", "label": "Short", "reason": "简单的物品罗列，无逻辑演进空间。"}
+{"query": "针对“是否应该推迟退休年龄”这一话题，写一篇正反双方观点详尽的辩论赛攻辩小结。", "label": "Long", "reason": "辩论材料需对多元观点进行归纳、对比与反驳，逻辑层次感极强。"}
+{"query": "将这段古文翻译成现代白话文：“学而时习之，不亦说乎？”", "label": "Short", "reason": "经典语句翻译，重在对单一语意的准确理解。"}
+{"query": "创作一个儿童绘本的故事脚本，讲述一只不想冬眠的熊，要分场景描述画面内容。", "label": "Long", "reason": "绘本脚本涉及视觉与文字的同步转换，需规划场景序列与情节节奏。"}
+{"query": "拒绝朋友的周末聚餐邀请，写一条委婉的微信回复。", "label": "Short", "reason": "日常社交博弈，侧重话术修饰，篇幅短小。"}
+{"query": "写一篇关于“抑郁症的成因与治疗”的心理学深度科普文章，引用专业数据。", "label": "Long", "reason": "深度科普涉及病理学分析与医学实证，需要严谨的论述框架支撑。"}
+{"query": "赞美一下今天的晚霞，写一句发Instagram的英文配文。", "label": "Short", "reason": "即兴情感抒发，侧重氛围渲染与词汇选择。"}
+{"query": "为一个全新的化妆品品牌撰写完整的品牌故事，包含品牌起源、核心理念和愿景。", "label": "Long", "reason": "品牌故事需建立完整的情感纽带与商业叙事，必须进行篇章级构思。"}
+{"query": "用三个成语形容今天的股市大跌。", "label": "Short", "reason": "极致概括任务，侧重词汇映射。"}
+{"query": "请写一份详细的房屋装修施工计划书，包含水电改造、木工、油漆等各阶段的时间节点。", "label": "Long", "reason": "施工计划涉及复杂的时间调度与工程衔接，属于典型的流程规划。"}
+{"query": "祝贺朋友新婚快乐，写一个红包封面上的短语，不超过10个字。", "label": "Short", "reason": "极短文本创意，追求形式感与寓意。"}
+{"query": "扩写《龟兔赛跑》的故事，将其改编成一个具有现代讽刺意义的成人寓言，不少于800字。", "label": "Long", "reason": "改编任务需重新注入主旨并重塑情节逻辑，属于深度的再创写规划。"}
+{"query": "问候早安，发给异地恋的对象，要暖心。", "label": "Short", "reason": "即时性的情感传达，重在神韵而非篇幅。"}
+{"query": "写一份关于“大学生就业难”问题的社会调查报告，需要分析政策、企业和学生三方面的因素。", "label": "Long", "reason": "多因素综合分析需分板块论证，属于结构化的学术写作任务。"}
+{"query": "猜个谜语：“身穿绿衣裳，肚里红又甜，夏天最爱吃。”（打一水果）", "label": "Short", "reason": "传统的文字解谜，逻辑单一。"}
+{"query": "构思一个赛博朋克风格的侦探游戏支线任务，包含任务目标、NPC对话和奖励机制。", "label": "Long", "reason": "游戏任务涉及规则互动与分支叙事设计，需要详细的功能与剧情规划。"}
+{"query": "简述牛顿第一定律的内容。", "label": "Short", "reason": "物理常识简答，直接复述既有知识点。"}
+{"query": "写一篇长篇游记，记录你在西藏徒步的半个月经历，要描写沿途的风景和心路历程。", "label": "Long", "reason": "游记需承载大量时空转换与心理演变，必须规划叙事脉络。"}
+{"query": "给这款洗面奶写一个淘宝好评，凑够20个字拿积分。", "label": "Short", "reason": "日常消费评价，侧重单点夸赞，无需逻辑链条。"}
+{"query": "为一场大型慈善晚宴写一份完整的主持人串词，包含开场白、嘉宾介绍、互动环节和结束语。", "label": "Long", "reason": "串词涉及整场活动的节奏把控与转场衔接，是典型的线性结构规划。"}
+{"query": "用“震惊”体写一个吸引眼球的新闻标题。", "label": "Short", "reason": "侧重情绪渲染与噱头设计，属于短文本创意。"}
+{"query": "详细分析特斯拉和比亚迪在电动车市场上的竞争优劣势，写一篇深度财经分析文。", "label": "Long", "reason": "财经分析需通过多维度的财务与战略数据进行对比，需严谨逻辑架构。"}
+{"query": "帮我回复老板：“收到，我会马上处理。”", "label": "Short", "reason": "极致精简的任务确认。"}
+{"query": "创作一个关于“时间循环”的剧本杀剧本，设定5个角色的背景故事和杀人动机。", "label": "Long", "reason": "剧本杀极其依赖角色间的逻辑博弈与核心诡计，必须通过高强度规划实现。"}
+{"query": "写一句励志名言，贴在高考班级的墙上。", "label": "Short", "reason": "单纯的情绪激励短语。"}
+{"query": "写一篇关于“人类基因组计划”的详细介绍，包含其历史背景、科学意义和伦理争议。", "label": "Long", "reason": "科普长文需兼顾历史、科学与伦理多维度，需要深度的体系化构思。"}
+{"query": "夸一下妈妈做的菜好吃，一句话。", "label": "Short", "reason": "单纯的生活化情感赞美。"}
+{"query": "请构思一部长篇古言小说的完整大纲，包含男女主的感情线发展和朝堂权谋斗争。", "label": "Long", "reason": "长篇小说架构涉及多线叙事的平衡与伏笔设置，必须进行全局统筹规划。"}
+{"query": "什么是“蝴蝶效应”？简单解释一下。", "label": "Short", "reason": "科普名词概念的简短澄清。"}
+{"query": "写一份创业公司的商业计划书(BP)，详细阐述产品痛点、解决方案、商业模式和融资计划。", "label": "Long", "reason": "商业计划书是针对商业逻辑的全面系统化展示，具备极高的结构化要求。"}
+{"query": "提醒群里的人，明天早上9点要核酸检测。", "label": "Short", "reason": "通知性任务，信息点固定。"}
+{"query": "为《三国演义》中的诸葛亮写一篇深度人物剖析，分析他的“忠”与“智”。", "label": "Long", "reason": "深度评析需结合大量文学细节进行分点论证，属于强思辨的长文。"}
+{"query": "写一首七律赞美长城。", "label": "Short", "reason": "古诗创作侧重瞬间灵感的捕捉与词句琢磨。"}
+{"query": "编写一份详细的Python爬虫实战指南，教如何爬取豆瓣电影Top250，包含代码逻辑解释。", "label": "Long", "reason": "技术指南需分解代码步骤、原理并处理异常逻辑，必须建立步骤规划。"}
+{"query": "写一个关于“减肥”的幽默段子。", "label": "Short", "reason": "幽默逻辑直出，无长篇构思空间。"}
+{"query": "创作一个发生在二战时期的间谍故事，主角是双面间谍，情节要跌宕起伏，字数2000+。", "label": "Long", "reason": "谍战题材涉及高频率的身份博弈与情节转折，需要精细的情节构思。"}
+{"query": "翻译：“Stay hungry, stay foolish.”", "label": "Short", "reason": "单一短语的对应转译。"}
+{"query": "写一篇关于“如何培养儿童阅读习惯”的育儿指南长文，给出具体的分龄建议。", "label": "Long", "reason": "教育指南涉及儿童心理规律与阶段性策略，需要系统化的逻辑梳理。"}
+{"query": "给刚分手的闺蜜写一段安慰的话，短一点。", "label": "Short", "reason": "情绪导向的短文本互动。"}
+{"query": "构思一个“末日废土”风格的游戏地图设定，详细描述由于辐射变异的动植物和避难所。", "label": "Long", "reason": "地图设定涉及生态规律、地理布局与避难规则的系统性构筑。"}
+{"query": "用三个词概括你对未来的期望。", "label": "Short", "reason": "极致的关键词映射。"}
+{"query": "写一份详尽的“婚礼筹备流程表”，从订酒店到婚礼当天的具体时间安排。", "label": "Long", "reason": "流程表涉及大量时序安排与物资协调，属于高精密的时间规划任务。"}
+{"query": "写一句吐槽周一还要上班的话。", "label": "Short", "reason": "日常情绪排解，篇幅极短。"}
+{"query": "为一部纪录片《大国工匠》撰写详细的解说词脚本，重点介绍一位木雕师傅的生平。", "label": "Long", "reason": "解说词需配合画面呈现节奏，涉及叙事逻辑与人文情感的平衡规划。"}
+{"query": "推荐一首适合下雨天听的歌，并用一句话说明理由。", "label": "Short", "reason": "单点推荐任务，直接给出结果。"}
+{"query": "写一篇关于“ChatGTP原理”的技术博客，深入浅出地讲解Transformer架构和RLHF。", "label": "Long", "reason": "技术分析博客涉及底层算法机制的拆解与推演，必须建立严谨论证逻辑。"}
+{"query": "祝老师教师节快乐，写一句写在贺卡上的话。", "label": "Short", "reason": "礼仪性短语任务。"}
+{"query": "创作一个奇幻小说的序章，描写魔王复活的场景，要有史诗感，不少于1000字。", "label": "Long", "reason": "史诗感的营造需通过宏大的环境描写与心理压迫层层递进，需要叙事构思。"}
+{"query": "帮我生成一个强密码，包含大小写字母和数字。", "label": "Short", "reason": "纯粹的工具指令，无文本创作逻辑。"}
+{"query": "写一份关于“猫咪常见疾病预防与治疗”的养宠百科全书章节。", "label": "Long", "reason": "百科章节涉及多类别疾病的系统分类与防治方法，属于结构化知识科普。"}
+{"query": "问一下淘宝客服，这件衣服发什么快递。", "label": "Short", "reason": "简单的日常购物询问。"}
+{"query": "详细复盘上个月的项目失误，撰写一份深度反思报告，包含改进措施。", "label": "Long", "reason": "复盘报告涉及因果追溯与逻辑推演，属于深度的逻辑反思任务。"}
+{"query": "用“如坐针毡、如芒刺背、如鲠在喉”写一个句子。", "label": "Short", "reason": "词汇应用练习。"}
+{"query": "构思一个以“平行宇宙”为核心设定的科幻电影剧本，设计三条不同的故事线交汇。", "label": "Long", "reason": "多线叙事涉及复杂的逻辑交叉点设计，极度考验全局规划能力。"}
+{"query": "夸我今天的妆容好看，简短点。", "label": "Short", "reason": "单一的情绪赞美，直接产出结果。"}
+{"query": "写一篇关于“咖啡发展史”的长文，从埃塞俄比亚的发现到现代精品咖啡浪潮。", "label": "Long", "reason": "历史科普涉及时间流转与文化变迁，需要清晰的年代结构规划。"}
+{"query": "告诉我北京明天的天气怎么样。", "label": "Short", "reason": "简单的信息查询反馈。"}
+{"query": "请写一份“个人职业发展规划书”，规划未来3年、5年和10年的职业路径。", "label": "Long", "reason": "职业规划涉及长期阶段性的目标分解与执行策略，是典型的时间线规划。"}
+{"query": "写一句土味情话撩一下男朋友。", "label": "Short", "reason": "幽默创意短文本。"}
+{"query": "详细介绍中国八大菜系的特点、代表菜和烹饪技法，写成一篇美食鉴赏长文。", "label": "Long", "reason": "涉及多要素的分类对比与描述，需要清晰的横向结构规划。"}
+{"query": "感谢朋友送的生日礼物，发条微信。", "label": "Short", "reason": "简单的日常礼仪回应。"}
+{"query": "创作一个武侠小说的打斗场面，详细描写招式和内力对决，不少于800字。", "label": "Long", "reason": "动作描写需维持逻辑的连贯性与画面的层次感，属于高密度的创意规划。"}
+{"query": "总结这周的工作：完成了3个报表，开了一次会。", "label": "Short", "reason": "事实性的信息摘要总结。"}
+{"query": "写一份关于“智能家居系统”的产品需求文档(PRD)，包含功能列表和用户交互流程。", "label": "Long", "reason": "PRD是极致结构化的逻辑文书，涉及业务逻辑、功能拆解等多维规划。"}
+{"query": "给这个视频起个标题，内容是猫咪在跳舞。", "label": "Short", "reason": "单点创意标题任务。"}
+{"query": "为一款RPG游戏设计一个最终BOSS的背景故事，包括他的堕落原因和统治世界的野心。", "label": "Long", "reason": "人物小传涉及性格塑造与因果宿命论述，属于叙事性规划任务。"}
+{"query": "用英语说“我爱你”。", "label": "Short", "reason": "单句翻译反馈。"}
+{"query": "写一篇关于“如何提高睡眠质量”的健康指南，包含饮食、运动和心理调节建议。", "label": "Long", "reason": "健康指南需从多个互补维度提供系统建议，需要建立论述架构。"}
+{"query": "祝大家新年快乐，万事如意。", "label": "Short", "reason": "标准的节日祝福。"}
+{"query": "构思一个发生在太空飞船上的密室逃脱游戏流程，包含5个高难度的谜题设计。", "label": "Long", "reason": "游戏设计涉及解谜逻辑与场景互动，必须进行高强度的规则规划。"}
+{"query": "评价一下《狂飙》这部剧，一句话。", "label": "Short", "reason": "即兴的单点评价反馈。"}
+{"query": "写一份详尽的“家庭应急物资储备清单及使用手册”，包含急救包、食品和工具。", "label": "Long", "reason": "应急手册涉及分类指引与具体操作说明，属于强结构化实用文书。"}
+{"query": "问候晚安。", "label": "Short", "reason": "简单的生活礼仪。"}
+{"query": "创作一个关于“人与机器人相爱”的短篇悲剧小说，情感要细腻，篇幅要长。", "label": "Long", "reason": "情感叙事需通过细腻的心理描摹与冲突设计逐步演进，属于长叙事规划。"}
+{"query": "你的座右铭是什么？", "label": "Short", "reason": "简单的概念反馈。"}
+{"query": "写一篇关于“文艺复兴时期艺术特点”的学术论文摘要及大纲。", "label": "Long", "reason": "学术论文大纲是极致的逻辑架构展示，必须体现严谨的层级规划。"}
+{"query": "帮我拒绝推销电话：“不需要，谢谢。”", "label": "Short", "reason": "单点的话术指令。"}
+{"query": "详细分析《西游记》中九九八十一难的结构安排及其寓意，写一篇文学赏析。", "label": "Long", "reason": "深度赏析需对文学结构进行解构并提炼精神内核，属于深度逻辑写作。"}
+{"query": "给我起个微信名，要高冷一点。", "label": "Short", "reason": "简单的短文本创意匹配。"}
+{"query": "写一份关于“公司团建去海边”的详细活动策划案，包含预算、流程和安全预案。", "label": "Long", "reason": "策划案涉及多方面的资源协调与流程把控，属于线性时间与资源规划。"}
+{"query": "祝贺朋友考上研究生，简单两句。", "label": "Short", "reason": "日常性的礼仪互动。"}
+{"query": "创作一个都市异能小说的开头，描写主角在深夜觉醒超能力的场景，字数要多。", "label": "Long", "reason": "场景描写需通过多角度的环境渲染与感官堆砌维持篇幅，需要叙事规划。"}
+{"query": "用一句话证明你看过《甄嬛传》。", "label": "Short", "reason": "趣味性的单点常识映射。"}
+{"query": "写一篇关于“5G技术如何改变工业互联网”的深度科技报道。", "label": "Long", "reason": "科技报道需结合前沿趋势进行因果论证与案例展示，属于强逻辑长文。"}
+{"query": "提醒自己带伞，明天有雨。", "label": "Short", "reason": "单点的事务性备忘录。"}
+{"query": "为一个博物馆写一份详尽的导览词，介绍镇馆之宝“青铜神树”的历史和工艺。", "label": "Long", "reason": "导览词涉及历史叙述与工艺拆解的平衡，需要按逻辑板块规划解说词。"}
+{"query": "什么是“内卷”？简短解释。", "label": "Short", "reason": "社会学名词概念的简练定义。"}
+{"query": "写一份关于“校园霸凌现象”的调查报告，包含问卷数据分析和专家建议。", "label": "Long", "reason": "调查报告需承载客观数据与主观建议，需要分板块进行系统论证。"}
+{"query": "夸这个宝宝真可爱。", "label": "Short", "reason": "单纯的生活赞美。"}
+{"query": "构思一个大型奇幻史诗三部曲的小说大纲，跨度一千年，涉及神魔大战。", "label": "Long", "reason": "史诗架构涉及极其庞大的时间跨度与群像关系设计，必须进行高强度统筹。"}
+{"query": "写一句关于“坚持”的名言。", "label": "Short", "reason": "单纯的信息检索与直出。"}
+{"query": "写一篇关于“如何鉴别真假皮具”的实用指南长文，包含看、摸、闻等具体方法。", "label": "Long", "reason": "指南需拆解具体的鉴别维度并分点阐述，属于结构化实用文书。"}
+{"query": "回复“好的”。", "label": "Short", "reason": "最极致的信息反馈。"}
+{"query": "详细描述2050年未来城市的景象，包含交通工具、建筑风格和生活方式，写成科幻设定集。", "label": "Long", "reason": "科幻设定涉及多个维度的逻辑自洽与细节堆砌，属于系统性设定任务。"}
+{"query": "此时此刻，吟诗一首。", "label": "Short", "reason": "侧重瞬间灵感的传统文学表现。"}
+{"query": "写一份关于“新能源电池回收技术”的技术综述文章，分析当前主流技术路线。", "label": "Long", "reason": "技术综述涉及多元技术路线的分类、对比与评价，需严谨论证架构。"}
+{"query": "给宠物狗起个名字。", "label": "Short", "reason": "极短文本的创意任务。"}
+{"query": "创作一个关于“泰坦尼克号”沉没当晚的幸存者回忆录，细节要真实感人。", "label": "Long", "reason": "回忆录需建立极强的情感叙事与时间节点衔接，属于感性导向的叙事规划。"}
+{"query": "用Emoji表情描述你今天的心情。", "label": "Short", "reason": "非传统文本的情感符号映射。"}
+{"query": "写一份“个人年度阅读总结”，详细回顾今年读过的10本好书及感悟。", "label": "Long", "reason": "读书笔记需对多元项目进行归纳与主观评价，属于结构化回顾任务。"}
+{"query": "祝老爸父亲节快乐。", "label": "Short", "reason": "日常性节日祝福。"}
+{"query": "构思一个“全员恶人”的犯罪电影剧本大纲，设计精妙的高智商犯罪手法。", "label": "Long", "reason": "犯罪叙事极度考验逻辑链条的严密性与对抗感，必须全局统筹。"}
+{"query": "怎么做西红柿炒鸡蛋？简单说步骤。", "label": "Short", "reason": "固定流程的简单描述反馈。"}
+{"query": "写一篇关于“中国古代服饰演变”的历史科普长文，从汉服到旗袍。", "label": "Long", "reason": "涉及漫长历史跨度的朝代演进分析，必须建立清晰的时间轴结构。"}
+{"query": "约朋友周末去看电影，发微信。", "label": "Short", "reason": "简单的日常社交发起。"}
+{"query": "详细分析苹果公司历代iPhone的设计语言演变，写一篇深度设计评论。", "label": "Long", "reason": "深度评论需梳理工业设计的演变规律并进行因果评析，需要架构支持。"}
+{"query": "说一句歇后语。", "label": "Short", "reason": "传统的单点创意常识检索。"}
+{"query": "Write a 500-word fairytale about a brave little mouse and a friendly dragon.", "label": "Long", "reason": "Explicit request for a story with a specific length; follows a standard narrative arc."}
+{"query": "What is the capital city of France?", "label": "Short", "reason": "Simple factual retrieval with a direct answer."}
+{"query": "Draft a professional cover letter for a Marketing Manager position at a tech company.", "label": "Long", "reason": "Standard business document; requires a structured introduction, body, and conclusion."}
+{"query": "Translate 'I would like to order a cup of coffee' into Spanish.", "label": "Short", "reason": "Routine conversational translation."}
+{"query": "Explain the step-by-step process of how a bill becomes a law in the United States.", "label": "Long", "reason": "Procedural explanation; requires a logical, sequential structure."}
+{"query": "Give me a catchy slogan for a new brand of organic apple juice.", "label": "Short", "reason": "Short-form marketing creative; focuses on brevity and impact."}
+{"query": "Write a 3-day travel itinerary for a first-time visitor to Tokyo, Japan.", "label": "Long", "reason": "Planning task; requires daily breakdowns and specific recommendations."}
+{"query": "What is the square root of 256?", "label": "Short", "reason": "Direct mathematical calculation."}
+{"query": "Write an introductory essay about the causes and effects of the French Revolution.", "label": "Long", "reason": "Academic summary; requires a thesis statement and thematic paragraphs."}
+{"query": "Who is the author of 'The Great Gatsby'?", "label": "Short", "reason": "Direct literary fact retrieval."}
+{"query": "Describe the main plot of the movie 'The Lion King' in three detailed paragraphs.", "label": "Long", "reason": "Narrative summary with specific structural constraints."}
+{"query": "List three benefits of regular physical exercise.", "label": "Short", "reason": "Simple informational list."}
+{"query": "Write a short ghost story set in an abandoned Victorian mansion.", "label": "Long", "reason": "Creative narrative; requires setting the scene and building suspense."}
+{"query": "How many centimeters are in a meter?", "label": "Short", "reason": "Basic unit conversion fact."}
+{"query": "Create a detailed tutorial on how to bake a classic New York-style cheesecake.", "label": "Long", "reason": "Recipe/tutorial; requires ingredients list and chronological instructions."}
+{"query": "Write a short pun about a scientist.", "label": "Short", "reason": "Brief wordplay; spontaneous generation."}
+{"query": "Write a formal apology letter to a customer whose package was delayed.", "label": "Long", "reason": "Professional correspondence; needs a polite and structured tone."}
+{"query": "What is the chemical symbol for Helium?", "label": "Short", "reason": "Factual science retrieval."}
+{"query": "Compose a speech for a high school graduation about the value of friendship.", "label": "Long", "reason": "Oral presentation; requires an opening, personal anecdotes, and a closing message."}
+{"query": "Translate 'Happy New Year' into Mandarin Chinese.", "label": "Short", "reason": "Common holiday greeting translation."}
+{"query": "Analyze the themes of power and corruption in George Orwell's 'Animal Farm'.", "label": "Long", "reason": "Literary analysis; requires deep thematic exploration and structure."}
+{"query": "What is the tallest mountain on Earth?", "label": "Short", "reason": "Geography fact retrieval."}
+{"query": "Write a job description for a Senior Software Engineer specializing in Python.", "label": "Long", "reason": "Structured professional document; needs sections for responsibilities and requirements."}
+{"query": "Give me a quick hack for cleaning a microwave without chemicals.", "label": "Short", "reason": "Simple actionable tip."}
+{"query": "Draft a script for a 5-minute educational video about the solar system.", "label": "Long", "reason": "Scriptwriting; requires scenes, dialogue, and a logical flow of information."}
+{"query": "Who painted the 'Mona Lisa'?", "label": "Short", "reason": "Art history fact."}
+{"query": "Write a 'Day in the Life' story from the perspective of a person living in the year 2100.", "label": "Long", "reason": "Creative fiction; requires world-building and a chronological narrative."}
+{"query": "What are the primary colors in the RGB model?", "label": "Short", "reason": "Basic color theory fact."}
+{"query": "Write a long-form article discussing the benefits and risks of Artificial Intelligence.", "label": "Long", "reason": "Expository writing; requires a balanced, structured approach with multiple points."}
+{"query": "How do you say 'Excuse me' in Japanese?", "label": "Short", "reason": "Basic phrase translation."}
+{"query": "Explain how the process of evaporation and condensation forms rain.", "label": "Long", "reason": "Scientific cycle explanation; needs a clear, step-by-step logic."}
+{"query": "List the first five elements of the periodic table.", "label": "Short", "reason": "Simple informational list."}
+{"query": "Write a 1000-word biography of Leonardo da Vinci.", "label": "Long", "reason": "Extensive biography; requires chronological structure and key milestones."}
+{"query": "What is the currency of the United Kingdom?", "label": "Short", "reason": "Economic fact retrieval."}
+{"query": "Draft a business plan for a local organic bakery startup.", "label": "Long", "reason": "Complex formal document; requires market analysis, products, and financials."}
+{"query": "Give me a synonym for 'Intelligent'.", "label": "Short", "reason": "Linguistic task."}
+{"query": "Write a science fiction story about the first manned mission to land on Jupiter's moon, Europa.", "label": "Long", "reason": "Narrative fiction; requires setting, character development, and a plot."}
+{"query": "How many continents are there in the world?", "label": "Short", "reason": "Geography fact."}
+{"query": "Write a detailed product review for a high-end noise-canceling headphone.", "label": "Long", "reason": "Evaluation task; requires structured sections on design, sound, and battery."}
+{"query": "Translate 'I am very happy to meet you' into French.", "label": "Short", "reason": "Common social translation."}
+{"query": "Compose a detailed letter of recommendation for a student applying to medical school.", "label": "Long", "reason": "Formal letter; needs evidence-based praise and a professional structure."}
+{"query": "What is the boiling point of water at sea level?", "label": "Short", "reason": "Scientific fact."}
+{"query": "Write a long-form essay comparing the political systems of Ancient Athens and Modern Democracy.", "label": "Long", "reason": "Comparative history; needs thematic organization and analytical depth."}
+{"query": "Tell me a short joke about a pirate.", "label": "Short", "reason": "Brief entertainment; direct generation."}
+{"query": "Create an 8-week training program for a beginner preparing for their first 5K run.", "label": "Long", "reason": "Long-term schedule; requires a week-by-week progression plan."}
+{"query": "What is the largest country in the world by land area?", "label": "Short", "reason": "Geography fact."}
+{"query": "Draft a formal partnership proposal between a software company and an educational non-profit.", "label": "Long", "reason": "Business document; needs value propositions and operational details."}
+{"query": "Give me a quick tip for improving my posture while sitting.", "label": "Short", "reason": "Actionable advice snippet."}
+{"query": "Explain the major differences between the Romanesque and Gothic architectural styles.", "label": "Long", "reason": "Art history analysis; requires structural comparison and descriptions."}
+{"query": "Translate 'Have a great day' into Italian.", "label": "Short", "reason": "Common parting phrase translation."}
+{"query": "Write a mystery short story where a chef finds a secret map hidden inside a cookbook.", "label": "Long", "reason": "Narrative; requires a setup, mystery development, and a climax."}
+{"query": "What year did the Berlin Wall fall?", "label": "Short", "reason": "Historical date retrieval."}
+{"query": "Write a detailed guide on how to invest in the stock market for absolute beginners.", "label": "Long", "reason": "Educational guide; needs definitions, steps, and risk analysis."}
+{"query": "What is the capital of Canada?", "label": "Short", "reason": "Geography fact."}
+{"query": "Draft a formal project proposal for implementing solar panels on a corporate campus.", "label": "Long", "reason": "Technical business document; requires budget, timeline, and impact analysis."}
+{"query": "Who discovered Penicillin?", "label": "Short", "reason": "Scientific history fact."}
+{"query": "Write an in-depth analysis of the causes and consequences of the 2008 Financial Crisis.", "label": "Long", "reason": "Economic analysis; requires structured exploration of complex events."}
+{"query": "How many legs does a spider have?", "label": "Short", "reason": "Biological fact."}
+{"query": "Create a 4-week meal plan for someone wanting to follow a strictly plant-based (vegan) diet.", "label": "Long", "reason": "Dietary planning; requires nutritional balance and daily recipes."}
+{"query": "Translate 'Could you please show me the way to the train station?' into German.", "label": "Short", "reason": "Routine conversational translation."}
+{"query": "Write a full-length screenplay scene for a detective film where the lead discovers a clue in an old library.", "label": "Long", "reason": "Dramatic writing; requires dialogue, stage directions, and pacing."}
+{"query": "What is the largest organ in the human body?", "label": "Short", "reason": "Biology fact."}
+{"query": "Explain the step-by-step process of how diamonds are formed naturally in the Earth's mantle.", "label": "Long", "reason": "Geological explanation; requires logical, chronological stages."}
+{"query": "Write a short haiku about the spring season.", "label": "Short", "reason": "Short poetic form; relies on direct imagery."}
+{"query": "Draft a detailed 'Personal Growth Plan' focusing on improving emotional intelligence and public speaking.", "label": "Long", "reason": "Self-development document; requires structured goals and specific actions."}
+{"query": "What is the currency used in Switzerland?", "label": "Short", "reason": "Economic fact retrieval."}
+{"query": "Analyze the impact of social media on the mental health of teenagers over the last decade.", "label": "Long", "reason": "Sociological analysis; requires research-based structure and discussion."}
+{"query": "What is the official language of Brazil?", "label": "Short", "reason": "Linguistic fact."}
+{"query": "Write a long-form article on the history and evolution of the Olympics, from Ancient Greece to today.", "label": "Long", "reason": "Historical narrative; requires chronological segments and thematic points."}
+{"query": "How do you say 'Thank you very much' in Korean?", "label": "Short", "reason": "Common phrase translation."}
+{"query": "Write a 500-word essay about the importance of honeybees to our global ecosystem.", "label": "Long", "reason": "Science essay; requires structured logic and specific examples of impact."}
+{"query": "What are the four stages of the water cycle?", "label": "Short", "reason": "Science list retrieval."}
+{"query": "Draft a detailed business proposal for a mobile application that helps users reduce food waste.", "label": "Long", "reason": "Commercial document; requires features, target audience, and business model."}
+{"query": "Who is credited with inventing the telephone?", "label": "Short", "reason": "History of science fact."}
+{"query": "Write a comprehensive biography of Albert Einstein, including his early life and scientific breakthroughs.", "label": "Long", "reason": "Biographical narrative; needs structured timeline and scientific context."}
+{"query": "Give me a quick tip on how to keep bread fresh longer.", "label": "Short", "reason": "Simple household advice."}
+{"query": "Write a short story about a child who discovers a hidden world in their grandfather's clock.", "label": "Long", "reason": "Narrative fiction; requires plot development and world-building."}
+{"query": "What is the square root of 625?", "label": "Short", "reason": "Arithmetic task."}
+{"query": "Draft a 1500-word essay discussing the philosophical concept of 'The Good Life' according to Aristotle.", "label": "Long", "reason": "Academic essay; requires deep conceptual analysis and structured arguments."}
+{"query": "How many days are in a leap year?", "label": "Short", "reason": "Calendar fact."}
+{"query": "Write a detailed 'Safety Protocol' for hikers entering a high-risk bear territory.", "label": "Long", "reason": "Safety manual; requires specific warnings, steps, and structured layout."}
+{"query": "What is the synonym for 'Eloquent'?", "label": "Short", "reason": "Vocabulary retrieval."}
+{"query": "Create a 5-day itinerary for a family vacation to Rome, Italy, including kid-friendly activities.", "label": "Long", "reason": "Travel planning; requires daily scheduling and logistics."}
+{"query": "Translate 'I would like to order a pizza' into Italian.", "label": "Short", "reason": "Conversational translation."}
+{"query": "Draft an in-depth article about the future of space tourism and the hurdles humans must overcome.", "label": "Long", "reason": "Speculative non-fiction; needs a multi-faceted approach and structured discussion."}
+{"query": "What is the capital of Japan?", "label": "Short", "reason": "Geography fact."}
+{"query": "Write a 500-word letter of interest for a PhD program in Environmental Science.", "label": "Long", "reason": "Formal letter; needs structured academic background and goals."}
+{"query": "Tell me a short pun about an electrician.", "label": "Short", "reason": "Brief wordplay."}
+{"query": "Explain how the human eye processes light and allows us to see images and colors.", "label": "Long", "reason": "Biological explanation; requires logical, scientific steps."}
+{"query": "Who wrote 'Romeo and Juliet'?", "label": "Short", "reason": "Literary fact retrieval."}
+{"query": "Draft a formal project retrospective report analyzing the success and failure of a recently finished software launch.", "label": "Long", "reason": "Professional report; requires a structured review of data and outcomes."}
+{"query": "Give me a quick tip to remove coffee stains from a white rug.", "label": "Short", "reason": "Simple life hack snippet."}
+{"query": "Write a long-form story about a journey to find a mythical golden fountain in the Amazon rainforest.", "label": "Long", "reason": "Narrative; requires setting descriptions, obstacles, and character growth."}
+{"query": "Translate 'Could you please call me a taxi?' into Spanish.", "label": "Short", "reason": "Routine conversational translation."}
+{"query": "Explain the step-by-step process of how volcanoes erupt, from magma buildup to lava flow.", "label": "Long", "reason": "Geological explanation; needs a clear, sequential logic."}
+{"query": "What is the chemical formula for water?", "label": "Short", "reason": "Science fact."}
+{"query": "Analyze the impact of the Industrial Revolution on human social structures in 19th-century Britain.", "label": "Long", "reason": "Sociological/Historical analysis; requires research-based structure."}
+{"query": "Give me a one-sentence motivation for a Tuesday morning.", "label": "Short", "reason": "Brief inspirational quote."}
+{"query": "Write an instructional guide on how to perform a basic oil change on a car.", "label": "Long", "reason": "Technical manual; requires materials list and structured procedural steps."}
+{"query": "How many legs does a centipede have?", "label": "Short", "reason": "Biological fact."}

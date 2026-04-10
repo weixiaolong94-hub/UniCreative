@@ -1,0 +1,200 @@
+{"query": "设想一种外星生物的进化路线。", "label": "Long", "reason": "涉及跨时空的生物逻辑推演。"}
+{"query": "全面分析俄乌冲突的地缘政治影响。", "label": "Long", "reason": "宏大复杂的国际关系分析。"}
+{"query": "评价一下刚才那段代码。", "label": "Short", "reason": "局部点评，直接指出优缺点即可。"}
+{"query": "为什么《红楼梦》后四十回被认为是高鹗续写的？", "label": "Long", "reason": "文学考据，需列举伏笔、文风、史料等多方面结构化证据。"}
+{"query": "Design a 'Comprehensive Insurance Policy' for a superhero who accidentally destroys skyscrapers.", "label": "Long", "reason": "Bureaucratic parody; needs structured clauses, premiums, and exclusions."}
+{"query": "构思一个放置类修仙游戏的数值体系。", "label": "Long", "reason": "涉及增长模型、资源循环与平衡，是极高难度的系统规划。"}
+{"query": "给我一个能让人瞬间泪崩的句子。", "label": "Short", "reason": "情感瞬间暴击，侧重极短文本的张力。"}
+{"query": "Write a 'Limerick' about a robot that fell in love with a toaster.", "label": "Short", "reason": "Rigid creative form (AABBA); relies on rhyme and rhythm."}
+{"query": "假如你是古代刺客任务失败写心理活动。", "label": "Long", "reason": "叙事性强，侧重环境描写与心理演变铺垫。"}
+{"query": "概括《百年孤独》的人物关系，越短越好。", "label": "Short", "reason": "极致概括任务，不可规划。"}
+{"query": "详述中国古代选官制度的演变（从察举制到科举制）。", "label": "Long", "reason": "历史跨度大，需梳理各阶段特点与演变动因，逻辑链长。"}
+{"query": "Analyze the 'Evolution of the Hero's Journey' from Gilgamesh to Harry Potter.", "label": "Long", "reason": "Comparative literature; requires a structured 'Monomyth' stage breakdown."}
+{"query": "详述半导体芯片的制造工艺流程。", "label": "Long", "reason": "极度复杂的工业化流程科普，环节极多。"}
+{"query": "告诉我怎么追女生。", "label": "Short", "reason": "通常给出几条核心建议即可，不涉及长篇论证。"}
+{"query": "构思一个以“味道”为线索的悬疑破案故事。", "label": "Long", "reason": "需设计核心诡计与破案线索，属于严谨的叙事规划。"}
+{"query": "深度对比分析iOS和Android系统的生态差异。", "label": "Long", "reason": "长篇科技对比分析。"}
+{"query": "续写这个故事：午夜12点，镜子里多了一个人...", "label": "Long", "reason": "恐怖叙事展开，需规划悬念、发展与高潮。"}
+{"query": "怎么缓解焦虑？", "label": "Short", "reason": "常见的贴士清单。"}
+{"query": "模拟一场面试，你是面试官，问我三个问题。", "label": "Short", "reason": "简单的对话角色扮演，内容量极少。"}
+{"query": "怎么把大象装进冰箱？", "label": "Short", "reason": "逻辑陷阱或脑筋急转弯。"}
+{"query": "给我一个早起的动力。", "label": "Short", "reason": "单纯的情绪鸡汤。"}
+{"query": "详述咖啡豆从种子到杯子的全过程。", "label": "Long", "reason": "涉及农业、工业、制作多环节，属于全流程科普。"}
+{"query": "Devise a 'Rehabilitation Program' for a supervillain who specializes in climate-themed crimes.", "label": "Long", "reason": "Social/Psychological planning; requires phases of therapy and community service logic."}
+{"query": "Develop a full 'Product Requirement Document' (PRD) for a dream-recording device.", "label": "Long", "reason": "Formal business/tech document; requires specific sections like User Stories and Tech Specs."}
+{"query": "Construct a 'Detailed Mythos' for a civilization that worships a giant, ancient computer.", "label": "Long", "reason": "World-building/Religion; needs a structured 'Genesis' and 'Commandments' logic."}
+{"query": "帮我写一句给前任的狠话。", "label": "Short", "reason": "情绪宣泄创意。"}
+{"query": "写一段描写“孤独”的文字，不要出现“孤独”两个字。", "label": "Short", "reason": "侧重氛围感描写与词汇规避，直接生成效果更佳。"}
+{"query": "Outline a 10-year geopolitical strategy for a nation that has just discovered a portal to 18th-century America.", "label": "Long", "reason": "Alternative history/strategy; needs complex planning across diplomatic, economic, and military lines."}
+{"query": "用三个词概括整个人类文明史。", "label": "Short", "reason": "约束极死（三个词），侧重极致压缩与词汇选择，不可规划。"}
+{"query": "写一份关于“职场PUA”的防范手册。", "label": "Long", "reason": "手册涉及定义、分类、应对策略，具备强结构化属性。"}
+{"query": "假如每个人头上都有生命倒计时...写个故事设定。", "label": "Long", "reason": "社会规则演变推演与叙事逻辑构建。"}
+{"query": "Write a 'Manifesto' for a political party that only represents 'Procrastinators.'", "label": "Short", "reason": "Satirical/Creative; ironically short is usually better for this prompt."}
+{"query": "我想给未来的自己写一封信。", "label": "Long", "reason": "涉及回顾、反思和展望，情感逻辑需要递进，属于长叙事构思。"}
+{"query": "为什么我们要探索太空？", "label": "Long", "reason": "宏大议题，涉及哲学、资源、生存等维度的深度论述。"}
+{"query": "撰写一份公司遭遇数据泄露后的公关危机处理方案。", "label": "Long", "reason": "方案涉及声明、调查、补救等严谨阶段，需规划结构。"}
+{"query": "全面分析日本核污水排海的长期环境影响。", "label": "Long", "reason": "环境科学深度分析。"}
+{"query": "写一副对联，送给程序员。", "label": "Short", "reason": "创意短文本产出。"}
+{"query": "谈谈你对“元宇宙”泡沫破裂的看法。", "label": "Long", "reason": "深度观点阐述，需要论点、论据和结论，属于严谨议论文逻辑。"}
+{"query": "Rewrite 'The Raven' by Edgar Allan Poe, but it's about a tech support agent.", "label": "Short", "reason": "Parody/Rhythm-based creative writing; requires adherence to meter and rhyme."}
+{"query": "Give me a 'Deep Conversation Starter' for two people who have been trapped in an elevator for 48 hours.", "label": "Short", "reason": "Emotional resonance; short-form."}
+{"query": "构思一场完美的犯罪，警察永远抓不到凶手的那种。", "label": "Long", "reason": "需设计手法、时间线、反侦察逻辑，属于高密度逻辑规划。"}
+{"query": "怎么煮泡面最好吃？", "label": "Short", "reason": "生活技能提示。"}
+{"query": "用emoji讲一个故事。", "label": "Short", "reason": "非传统文本表达，重在符号映射，无篇章规划。"}
+{"query": "Compare the fall of the Qing Dynasty with the decline of the Ottoman Empire.", "label": "Long", "reason": "Comparative history; needs a structured analysis of internal and external factors."}
+{"query": "给我讲一个细思极恐的睡前故事。", "label": "Long", "reason": "“细思极恐”依赖逻辑反转和伏笔铺垫，必须先规划情节。"}
+{"query": "详细阐述“第一性原理”在马斯克创业中的应用。", "label": "Long", "reason": "理论结合案例，需深度分析其思维模型与执行逻辑。"}
+{"query": "Write a 'Ship's Log' for a ghost ship drifting through a nebula for 500 years.", "label": "Long", "reason": "Narrative/Atmospheric; needs a timeline showing the slow decay of the crew and ship."}
+{"query": "设想一种全新的语言，包括其基本语法规则。", "label": "Long", "reason": "语言学逻辑构建，需从音位、语序、变格等维度系统设定。"}
+{"query": "给我一个能让人失眠的恐怖短句。", "label": "Short", "reason": "创意短句张力挑战。"}
+{"query": "把这段2000字的演讲稿缩写成一句话的金句。", "label": "Short", "reason": "考验摘要提炼能力而非结构规划，输出极短。"}
+{"query": "Discuss the 'Psychological Impact' of living in a world where everyone's thoughts are public.", "label": "Long", "reason": "Social/Psychological analysis; requires a structured exploration of privacy and social norms."}
+{"query": "用Python写一个贪吃蛇游戏的代码。", "label": "Long", "reason": "需要规划类结构、主循环与函数逻辑，属于工程规划。"}
+{"query": "Design a 'Space Station Ecosystem' that relies entirely on fungi for food and oxygen.", "label": "Long", "reason": "Scientific world-building; needs biological cycles and technical modules."}
+{"query": "用Python打印“Hello World”。", "label": "Short", "reason": "极简编程任务。"}
+{"query": "Explain 'Inflation' to a dragon who only understands hoarding gold coins.", "label": "Short", "reason": "Creative persona/analogy."}
+{"query": "帮我生成一个强密码。", "label": "Short", "reason": "工具性反馈。"}
+{"query": "祝贺别人生日，但别说“生日快乐”四个字。", "label": "Short", "reason": "创意限制性任务，侧重短文本替换。"}
+{"query": "讲个冷笑话。", "label": "Short", "reason": "短小创意。"}
+{"query": "构造一个无限流小说的第一个副本设定。", "label": "Long", "reason": "副本包含规则、地图、NPC等高密度逻辑，需系统化构建。"}
+{"query": "Write a detailed 'Standard Operating Procedure' (SOP) for defusing a magical time bomb.", "label": "Long", "reason": "Technical/fantasy hybrid; needs clear steps, safety warnings, and logical sequences."}
+{"query": "Roast a medieval knight using 21st-century internet slang.", "label": "Short", "reason": "Style transfer/creative humor; relies on spontaneous linguistic vibrancy rather than a plan."}
+{"query": "推荐今天的晚餐。", "label": "Short", "reason": "简单直接的指令。"}
+{"query": "夸夸我，我今天考了100分。", "label": "Short", "reason": "单纯提供情绪价值，短文本互动。"}
+{"query": "讲个鬼故事，要搞笑的。", "label": "Short", "reason": "短篇段子创意。"}
+{"query": "说一句广东话的问候。", "label": "Short", "reason": "极短文本任务。"}
+{"query": "怎么委婉地告诉同事他有口臭？", "label": "Short", "reason": "沟通话术建议，短文本输出。"}
+{"query": "Compare the 'Renaissance' with the 'Digital Age' in terms of human creativity.", "label": "Long", "reason": "Cultural history; requires structured comparison of tools, patronage, and reach."}
+{"query": "帮我写一句墓志铭。", "label": "Short", "reason": "极短文本，重在哲学意蕴。"}
+{"query": "Propose a 'New Global Currency' based on 'Human Attention Span.'", "label": "Long", "reason": "Economic theory; needs to address valuation, inflation, and social consequences."}
+{"query": "如何评价ChatGPT的出现对人类的影响？", "label": "Long", "reason": "开放式大议题，涉及技术、社会、伦理等多维深度分析。"}
+{"query": "深度剖析“躺平”文化的社会根源。", "label": "Long", "reason": "社会学分析，需从经济压力、阶层固化多维度论证。"}
+{"query": "Summarize the entire history of the Roman Empire in exactly 15 words.", "label": "Short", "reason": "High-context topic but extreme length constraint; planning an outline would hinder the synthesis."}
+{"query": "Summarize the 'Concept of Infinity' for someone who can only count to ten.", "label": "Short", "reason": "Concept simplification; relies on a single clever analogy."}
+{"query": "帮我起个好听的笔名，我是写悬疑小说的。", "label": "Short", "reason": "极短文本任务，直接输出创意词汇。"}
+{"query": "设计一个剧本杀的凶手本，我要知道我几点干了什么。", "label": "Long", "reason": "极其依赖逻辑闭环的时间线（Timeline）规划。"}
+{"query": "构思一个“全人类突然失去视力”的末日开局。", "label": "Long", "reason": "设定与场景交互规划，属于宏大叙事构思。"}
+{"query": "假如你是秦始皇穿越到了现代，写第一天的经历。", "label": "Long", "reason": "需通过角色冲突构建细节，属于典型的创意叙事。"}
+{"query": "Design a comprehensive 'Zero-Waste' urban planning roadmap for a city of 10 million people.", "label": "Long", "reason": "Involves logistics, architecture, and policy-making; needs a step-by-step phased plan."}
+{"query": "给我的猫写一首诗。", "label": "Short", "reason": "灵感直觉型任务。"}
+{"query": "构思一个通过梦境来犯罪的故事逻辑。", "label": "Long", "reason": "设定与逻辑闭环设计，需类似《盗梦空间》式的规则构建。"}
+{"query": "Analyze the 'Game Theory' behind a typical high-school cafeteria social hierarchy.", "label": "Long", "reason": "Sociological/Mathematical; requires a structured 'Strategic Player' breakdown."}
+{"query": "模仿鲁迅的语气，骂一下现在的调休制度。", "label": "Short", "reason": "风格模仿，重在神韵抓取，通常短小精悍。"}
+{"query": "帮我把这段话翻译成文言文。", "label": "Short", "reason": "文体转换任务。"}
+{"query": "Create a 'Constitution' for a sentient AI collective living in the cloud.", "label": "Long", "reason": "Needs formal articles, rights, and responsibilities; requires a logical, hierarchical structure."}
+{"query": "推荐一部电影，只用一个词。", "label": "Short", "reason": "极致约束任务。"}
+{"query": "给我列一份“人生必看50部电影”清单。", "label": "Short", "reason": "简单Listing，无叙事逻辑。"}
+{"query": "详述心理学中的“斯德哥尔摩综合征”及其成因。", "label": "Long", "reason": "学术科普长文。"}
+{"query": "告诉我怎么系领带。", "label": "Short", "reason": "标准步骤说明，直接产出结果。"}
+{"query": "详细解读《易经》中“乾卦”的含义。", "label": "Long", "reason": "学术性国学解读，需梳理象、数、理多层面含义。"}
+{"query": "什么是“存在主义”？", "label": "Long", "reason": "哲学流派解释涉及历史背景、核心主张及影响，需长文科普。"}
+{"query": "Write a 'Recipe' for disaster.", "label": "Short", "reason": "Metaphorical creative writing; follows a recipe format but for an abstract concept."}
+{"query": "Give me a 'Life Hack' for a person who is currently being swallowed by a giant whale.", "label": "Short", "reason": "Surreal humor/advice; short-form absurdity."}
+{"query": "Explain the 'Fermi Paradox' to a toddler using only kitchen utensils as metaphors.", "label": "Short", "reason": "Metaphorical simplification; doesn't require a long-form outline."}
+{"query": "把这篇长新闻改写成一条Twitter推文。", "label": "Short", "reason": "摘要改写任务，受篇幅限制，不可规划。"}
+{"query": "Analyze the transition of art from 'Baroque' to 'Rococo' through a socio-political lens.", "label": "Long", "reason": "Art history; requires structural comparisons of aesthetics, patronage, and social values."}
+{"query": "怎么快速醒酒？", "label": "Short", "reason": "生活常识总结。"}
+{"query": "假如你是流浪地球MOSS，写一份人类观察报告。", "label": "Long", "reason": "独特的叙事视角与结构化总结需求。"}
+{"query": "Give me a 'Cryptic Clue' for a treasure hunt that leads to a library.", "label": "Short", "reason": "Riddle/Creative; focuses on wordplay."}
+{"query": "请为这篇长篇小说写一个只有200字的简介，要留有悬念。", "label": "Short", "reason": "摘要任务，强调“短”与“悬念”，不可复杂规划。"}
+{"query": "深度剖析《狂人日记》的象征意义。", "label": "Long", "reason": "文学批评深度长文。"}
+{"query": "Give me a 'Dumb Way to Die' in a sci-fi cyberpunk setting.", "label": "Short", "reason": "Creative/Humorous list item."}
+{"query": "Write a haiku about the paradox of Schrödinger's Cat.", "label": "Short", "reason": "Scientific complexity meets a rigid, short poetic form; requires intuitive imagery over structural logic."}
+{"query": "Create a 'Survival Guide' for an accountant who accidentally enters a high-fantasy battle.", "label": "Long", "reason": "Humorous/Logical; needs a structured 'Accountant's view' of magic and combat."}
+{"query": "Explain 'Quantum Entanglement' using the tone of a grumpy 1940s noir detective.", "label": "Short", "reason": "Style transfer/Creative persona; the core is the 'voice' rather than the length."}
+{"query": "帮我润色这段邮件，让它看起来更礼貌一点。", "label": "Short", "reason": "局部语言修饰，不涉及宏观篇章规划。"}
+{"query": "设计一款针对老年人的智能手表的功能清单。", "label": "Long", "reason": "涉及痛点分析与交互逻辑设计，属于系统性需求规划。"}
+{"query": "Summarize the plot of 'Interstellar' using only five emojis.", "label": "Short", "reason": "Visual abstraction; no planning required for symbolic mapping."}
+{"query": "分析《三体》中“黑暗森林法则”的逻辑漏洞。", "label": "Long", "reason": "需深度推演并组织论证逻辑，属于严谨的逻辑思辨任务。"}
+{"query": "撰写一份关于“如何在火星建立生态循环系统”的技术设想。", "label": "Long", "reason": "硬科幻设定需结合生物、工程、物理等进行系统建模。"}
+{"query": "Devise a 'Time Travel Logic' for a movie that avoids the Grandfather Paradox entirely.", "label": "Long", "reason": "Logical/Scientific theorizing; requires a consistent set of rules and examples."}
+{"query": "用程序员的方式写一封情书。", "label": "Short", "reason": "创意短文案转换。"}
+{"query": "用鲁迅的语气说“我想喝奶茶”。", "label": "Short", "reason": "极短语感练习。"}
+{"query": "怎么安慰考研失败的朋友？", "label": "Short", "reason": "建议型短文本。"}
+{"query": "帮我写个请假理由，真实点的。", "label": "Short", "reason": "简短文书转换。"}
+{"query": "整理一份极简主义生活指南。", "label": "Short", "reason": "功能性Listing，侧重内容整理而非叙事。"}
+{"query": "Detail a 'Colonization Plan' for Jupiter's moon Europa, focusing on sub-glacial habitats.", "label": "Long", "reason": "Engineering and survival strategy; requires phases of construction and life support."}
+{"query": "创作一个“缸中之脑”发现自己是缸中之脑的故事。", "label": "Long", "reason": "哲学惊悚叙事，侧重心理转折与逻辑反转规划。"}
+{"query": "设想一个没有货币的社会如何运转。", "label": "Long", "reason": "经济学思想实验，需构建资源分配模型。"}
+{"query": "构思一个关于“记忆在大脑中是实体书”的奇幻设定。", "label": "Long", "reason": "核心设定展开，需要构建世界观规则（如借阅、损毁、管理员）。"}
+{"query": "Analyze the character arc of 'Walter White' through the lens of Shakespearean tragedy.", "label": "Long", "reason": "Literary criticism; requires structured sections on Hubris, Hamartia, and Catharsis."}
+{"query": "什么是“第一性原理”？简单说。", "label": "Short", "reason": "精简概念科普。"}
+{"query": "重新设计《泰坦尼克号》的结局，让杰克活下来。", "label": "Long", "reason": "需修改原有剧情链条并保证逻辑自洽，属于重构叙事。"}
+{"query": "Translate the essence of 'Zen Buddhism' into a single, punchy marketing slogan.", "label": "Short", "reason": "Deep philosophy distilled into a short-form creative spark."}
+{"query": "生成一个随机UUID。", "label": "Short", "reason": "技术操作指令。"}
+{"query": "如果让你重写《权力的游戏》第八季，你会怎么写？", "label": "Long", "reason": "需梳理前作伏笔并重构人物弧光，涉及庞大叙事规划。"}
+{"query": "用一句话解释什么是GPT。", "label": "Short", "reason": "极致精炼任务。"}
+{"query": "策划一场令人难忘的求婚仪式，预算10万。", "label": "Long", "reason": "涉及流程、物资、人员配合的复杂方案策划。"}
+{"query": "Document the 'Lifecycle of a Star' as if it were a high-society celebrity biography.", "label": "Long", "reason": "Personification/Science; requires a chronological 'career' path from birth to death."}
+{"query": "分析一下为什么现在年轻人都不愿意结婚了。", "label": "Long", "reason": "复杂社会议题，需要从经济、观念、社会多维度进行结构化分析。"}
+{"query": "评价一下我写的这段代码。", "label": "Short", "reason": "局部审查反馈。"}
+{"query": "Critique the 'Modernist Architecture' of Le Corbusier from the perspective of a bird.", "label": "Long", "reason": "Satirical critique; requires a structured 'nesting' and 'flight path' perspective."}
+{"query": "翻译这篇古文：《出师表》。", "label": "Short", "reason": "逐句对应的翻译任务，不涉及篇章结构的二次规划。"}
+{"query": "猜猜我是谁？提示：红帽子、白胡子。", "label": "Short", "reason": "互动解谜，极短反馈。"}
+{"query": "Propose a 'Global Strategy' to prevent a fictional 'Gray Goo' nanotechnology disaster.", "label": "Long", "reason": "Technical/Strategy; requires a structured prevention, containment, and recovery plan."}
+{"query": "讲一个笑话，但是要最后才好笑（反转梗）。", "label": "Short", "reason": "虽然包含反转，但笑话结构通常短小，依靠即兴灵感。"}
+{"query": "Build a magic system based entirely on 'Sound' and 'Acoustic Resonance.'", "label": "Long", "reason": "World-building; needs definitions of power sources, limitations, and societal impact."}
+{"query": "设定一个只有女性的母系氏族社会结构。", "label": "Long", "reason": "社会学模型构建，涉及政治、经济、繁育等系统化设定。"}
+{"query": "Describe a color that doesn't exist to a person who has been blind since birth.", "label": "Short", "reason": "Abstract metaphor; relies on poetic 'sparkle' rather than logic."}
+{"query": "夸夸群语录，来一句。", "label": "Short", "reason": "单纯情绪价值输出。"}
+{"query": "Develop a 'Detailed Case Study' on the failure of the 'Segway' as a mass-market product.", "label": "Long", "reason": "Business analysis; requires sections on marketing, design, and market fit."}
+{"query": "假设你是一个被困在火星的宇航员，写第一篇日志。", "label": "Long", "reason": "生存日志需铺垫环境、心境与后续冲突，属于叙事起手。"}
+{"query": "怎么挑西瓜？", "label": "Short", "reason": "经验Listing总结。"}
+{"query": "Give me a 'Fortune Cookie' message for a time traveler who just accidentally killed their grandfather.", "label": "Short", "reason": "Extremely short, ironic creative writing."}
+{"query": "Write a 'Love Letter' from a computer virus to a firewall.", "label": "Short", "reason": "Personification/Creative; relies on tech-puns."}
+{"query": "Write a 'One-Sentence Review' of human history.", "label": "Short", "reason": "Extreme distillation of a macro-topic."}
+{"query": "Construct a 'Detailed Lore' for a forest where trees communicate via a complex stock market system.", "label": "Long", "reason": "Surreal world-building; needs a structured economic and biological logic."}
+{"query": "深度分析为什么TikTok能在全球成功。", "label": "Long", "reason": "多维度商业案例分析。"}
+{"query": "模仿小学生作文的语气，写“我的爸爸”。", "label": "Short", "reason": "风格模仿任务，逻辑简单，直接产出更符合“小学生”直觉。"}
+{"query": "假如恐龙没有灭绝，现在的世界会是什么样？推演一下。", "label": "Long", "reason": "需要构建架空世界的生态与文明逻辑，属于宏观推演。"}
+{"query": "帮我想个理由翘班。", "label": "Short", "reason": "即兴创意建议。"}
+{"query": "Draft an 'Ethics Board Report' on the use of human clones for organ harvesting.", "label": "Long", "reason": "Formal/Ethical writing; requires a balanced, structured pro/con analysis."}
+{"query": "详述中国高铁的发展历程及其技术突破。", "label": "Long", "reason": "长时段历史与技术总结。"}
+{"query": "Write a 'Legal Disclaimer' for a magic wand that has a 5% chance of turning the user into a goat.", "label": "Short", "reason": "Satirical legal writing; concise and punchy."}
+{"query": "Write a 'Clickbait Headline' for the discovery of fire by early humans.", "label": "Short", "reason": "Satirical modern adaptation."}
+{"query": "Write a 'Cursed' recipe for a cake that makes the eater forget their own name.", "label": "Short", "reason": "Creative/Fantasy short text; emphasizes atmosphere over instruction."}
+{"query": "详述区块链技术如何颠覆传统金融体系。", "label": "Long", "reason": "涉及机制分析与影响评估，需要深度的论述结构。"}
+{"query": "论证“人性本恶”。", "label": "Long", "reason": "哲学辩题，需要严密的逻辑链条与多角度引用论证。"}
+{"query": "Write a 'Slogan' for a retirement home for retired superheroes.", "label": "Short", "reason": "Creative/Humorous marketing."}
+{"query": "吐槽一下今天的天气。", "label": "Short", "reason": "即兴情绪宣泄，直接生成即可。"}
+{"query": "Write a 'Punny' obituary for a famous electrician.", "label": "Short", "reason": "Humor/Creative constraint; relies on wordplay."}
+{"query": "生成一个随机数。", "label": "Short", "reason": "纯粹指令，无文本规划空间。"}
+{"query": "写一首叙事长诗，讲述花木兰替父从军的全过程。", "label": "Short", "reason": "诗歌依赖韵律和意象直出，过度规划大纲会破坏文学直觉与诗意。"}
+{"query": "Pitch a 'Shark Tank' business idea for selling bottled 'Fresh Air' to Martians.", "label": "Short", "reason": "Creative pitch/sales copy; needs high energy and concise impact."}
+{"query": "怎么用微波炉热牛奶？", "label": "Short", "reason": "简单指令。"}
+{"query": "假如人类可以永生，社会伦理会面临哪些挑战？详述。", "label": "Long", "reason": "伦理学深入探讨，涉及资源分配、权力结构等长文论述。"}
+{"query": "假如地球停止转动，最初24小时会发生什么？", "label": "Long", "reason": "基于物理现象的时间线推演，需要按步描述连锁反应。"}
+{"query": "Detail the biological evolution of an organism that breathes liquid nitrogen on a rogue planet.", "label": "Long", "reason": "Speculative biology; requires a timeline of adaptation, anatomy, and ecological niche."}
+{"query": "Analyze the ethical implications of a 'Memory Tax' where citizens are charged for what they remember.", "label": "Long", "reason": "Philosophical and legal analysis requiring a multi-dimensional framework (economy, ethics, human rights)."}
+{"query": "Compare the 'Rise of the Internet' with the 'Invention of the Printing Press.'", "label": "Long", "reason": "Historical comparison; requires structured thematic points on information flow and social change."}
+{"query": "Summarize the 'Theory of Evolution' in the style of a Dr. Seuss poem.", "label": "Short", "reason": "High-context science + extreme stylistic constraint."}
+{"query": "Write a 'Field Guide' for a traveler visiting a city where gravity changes every hour.", "label": "Long", "reason": "Surreal/Technical; needs structured advice on movement, clothing, and scheduling."}
+{"query": "假如丧尸病毒爆发，你在地铁里，怎么求生？", "label": "Long", "reason": "生存推演需分步骤构建情景、环境交互与行动逻辑。"}
+{"query": "Draft a 'Peace Treaty' between Humans and Ants after a 50-year global war.", "label": "Long", "reason": "Legal/Diplomatic simulation; requires formal clauses and territory definitions."}
+{"query": "Pitch a 'Horror Movie' concept in exactly three sentences.", "label": "Short", "reason": "Constraint-based creative spark."}
+{"query": "Write a 'Broken' love letter where the grammar progressively degrades as the writer's heart breaks.", "label": "Short", "reason": "Stylistic experimentation; planning the 'degradation' often results in unnatural outputs."}
+{"query": "Write a mystery story ending where the reader realizes *they* are the murderer.", "label": "Long", "reason": "Narrative logic depends on subtle foreshadowing and a structured twist."}
+{"query": "Create a 'Cheat Sheet' for a spy who needs to infiltrate a high-stakes poker game in Atlantis.", "label": "Short", "reason": "Concise listing; information-dense but non-narrative."}
+{"query": "Trace the 'History of Salt' as the primary driver of human civilization.", "label": "Long", "reason": "Historical narrative; requires a chronological and thematic structure."}
+{"query": "Construct a 'Family Tree' for a dynasty of vampires spanning 1,000 years.", "label": "Long", "reason": "Narrative/History; requires a structured 'Who's Who' with birth/death dates and titles."}
+{"query": "Write a 'Post-Mortem' report for a failed space colony in the year 2099.", "label": "Long", "reason": "Requires a professional, structured breakdown of technical, social, and environmental failures."}
+{"query": "Explain 'Tax Brackets' using the metaphor of a tiered cake.", "label": "Short", "reason": "Simple analogy for a complex topic."}
+{"query": "撰写一份人工智能伦理规范草案。", "label": "Long", "reason": "法规性文书，条款多且结构严谨。"}
+{"query": "撰写一份“构建个人知识体系”的方法论。", "label": "Long", "reason": "方法论通常包含输入、处理、输出等多模块规划。"}
+{"query": "Detail the 'Geopolitics of the Moon' in a world where China and the US have permanent bases.", "label": "Long", "reason": "Political science/Sci-fi; requires a structured 'State of the Union' style report."}
+{"query": "Deeply evaluate the impact of the 'Great Reset' on global supply chain resilience.", "label": "Long", "reason": "Economic and political analysis involving data, trends, and future projections."}
+{"query": "给我生成5个关于“时间旅行”的短篇小说创意点子。", "label": "Short", "reason": "要的是“点子”碎片而非完整小说，不需要规划大纲。"}
+{"query": "Compare the 'Stoic' philosophy of Marcus Aurelius with modern 'CBT' therapy.", "label": "Long", "reason": "Comparative philosophy/psychology; requires a thematic structural breakdown."}
+{"query": "Write a 'Yelp Review' for a restaurant located in the center of a black hole.", "label": "Short", "reason": "Surreal humor; emphasizes atmosphere over length."}
+{"query": "Write a 'Slogan' for a company that sells 'Dehydrated Water.'", "label": "Short", "reason": "Surreal marketing; 100% creative spark."}
+{"query": "深度剖析特斯拉的商业模式。", "label": "Long", "reason": "商业分析涉及成本、定价、护城河等多环节结构化论述。"}
+{"query": "Write a '6-word Story' about the last human alive hearing a knock on the door.", "label": "Short", "reason": "Extreme brevity; every word must be perfect."}
+{"query": "Write a 1-sentence horror story that takes place in a bright, crowded shopping mall.", "label": "Short", "reason": "Extreme brevity; every word must be perfect."}
+{"query": "Write a 'Warning Label' for a portal to the 4th dimension.", "label": "Short", "reason": "Short/Satirical creative text."}
+{"query": "Simulate a debate between Plato and Elon Musk about the nature of reality.", "label": "Long", "reason": "Intellectual roleplay; requires structured arguments and counter-arguments from two distinct philosophies."}
+{"query": "Write a Python script that calculates the 'probability of God' based on user-defined parameters.", "label": "Short", "reason": "Code/Satire; the 'logic' is in the code structure, not a narrative plan."}
+{"query": "深度剖析希区柯克电影的悬疑技法。", "label": "Long", "reason": "拉片式深度分析分析，需长文论述。"}
+{"query": "构思一个“被困在同一天一万年”主角的心理变化。", "label": "Long", "reason": "漫长心路历程分析，需划分不同心理阶段进行论述。"}
+{"query": "深度复盘日本“失去的三十年”对中国经济的启示。", "label": "Long", "reason": "宏观经济深度对比分析，长文本论述。"}
+{"query": "Evaluate the 'Butterfly Effect' consequences of a single honeybee surviving in the year 2050.", "label": "Long", "reason": "Complex causal chain; requires a structured 'ripple effect' analysis."}
+{"query": "制定一份针对零基础的“3个月马拉松训练计划”。", "label": "Long", "reason": "需规划长期、渐进式的训练逻辑，属于专业计划。"}
